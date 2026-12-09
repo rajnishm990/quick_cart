@@ -1,0 +1,60 @@
+{
+  "products": [
+    {
+      "id": "instamart-1",
+      "name": "Amul Milk",
+      "brand": "Amul",
+      "pack": "500ml",
+      "price": 35,
+      "mrp": 36,
+      "available": true,
+      "eta_minutes": 17,
+      "image_url": "/static/milk.svg"
+    },
+    {
+      "id": "instamart-2",
+      "name": "Tata Salt",
+      "brand": "Tata",
+      "pack": "1kg",
+      "price": 27,
+      "mrp": 30,
+      "available": true,
+      "eta_minutes": 17,
+      "image_url": "/static/salt.svg"
+    },
+    {
+      "id": "instamart-3",
+      "name": "Aashirvaad Atta",
+      "brand": "Aashirvaad",
+      "pack": "5kg",
+      "price": 269,
+      "mrp": 280,
+      "available": true,
+      "eta_minutes": 17,
+      "image_url": "/static/atta.svg"
+    },
+    {
+      "id": "instamart-4",
+      "name": "Fortune Oil",
+      "brand": "Fortune",
+      "pack": "1l",
+      "price": 142,
+      "mrp": 160,
+      "available": true,
+      "eta_minutes": 17,
+      "image_url": "/static/oil.svg"
+    },
+    {
+      "id": "instamart-5",
+      "name": "Maggi",
+      "brand": "Maggi",
+      "pack": "70g",
+      "price": 13,
+      "mrp": 16,
+      "available": false,
+      "eta_minutes": 17,
+      "image_url": "/static/maggi.svg"
+    }
+  ],
+  "next": null
+}

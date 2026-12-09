@@ -1,0 +1,60 @@
+{
+  "products": [
+    {
+      "id": "blinkit-1",
+      "name": "Amul Milk",
+      "brand": "Amul",
+      "pack": "500ml",
+      "price": 34,
+      "mrp": 36,
+      "available": true,
+      "eta_minutes": 9,
+      "image_url": "/static/milk.svg"
+    },
+    {
+      "id": "blinkit-2",
+      "name": "Tata Salt",
+      "brand": "Tata",
+      "pack": "1kg",
+      "price": 28,
+      "mrp": 30,
+      "available": true,
+      "eta_minutes": 9,
+      "image_url": "/static/salt.svg"
+    },
+    {
+      "id": "blinkit-3",
+      "name": "Aashirvaad Atta",
+      "brand": "Aashirvaad",
+      "pack": "5kg",
+      "price": 265,
+      "mrp": 280,
+      "available": true,
+      "eta_minutes": 9,
+      "image_url": "/static/atta.svg"
+    },
+    {
+      "id": "blinkit-4",
+      "name": "Fortune Oil",
+      "brand": "Fortune",
+      "pack": "1l",
+      "price": 145,
+      "mrp": 160,
+      "available": true,
+      "eta_minutes": 9,
+      "image_url": "/static/oil.svg"
+    },
+    {
+      "id": "blinkit-5",
+      "name": "Maggi",
+      "brand": "Maggi",
+      "pack": "70g",
+      "price": 14,
+      "mrp": 16,
+      "available": true,
+      "eta_minutes": 9,
+      "image_url": "/static/maggi.svg"
+    }
+  ],
+  "next": null
+}
